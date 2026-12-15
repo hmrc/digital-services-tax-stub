@@ -2,12 +2,12 @@ import sbt.*
 
 object AppDependencies {
 
-  val hmrcBootstrapVersion = "10.7.0"
+  val hmrcBootstrapVersion = "10.9.0"
   val play = "30"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %% s"bootstrap-backend-play-$play" % hmrcBootstrapVersion,
-    "io.chrisdavenport" %% "cats-scalacheck"           % "0.3.2"
+    "io.chrisdavenport" %% "cats-scalacheck"           % "0.5.0"
   )
 
   val test: Seq[ModuleID] = Seq(
